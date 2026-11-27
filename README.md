@@ -107,13 +107,27 @@ npm run build        # 输出 dist/
 
 ## 安装 / 更新
 
-编译后把 `package.json` 和 `dist/` 复制到：
+**方式一：直接下载 Release（推荐）**
+
+到 [Releases](https://github.com/stormAPI/tabby-sftp-explorer/releases) 下载 `tabby-sftp-explorer-manual.zip`，解压后得到 `tabby-sftp-explorer` 目录，整个目录放进：
+
+```
+%APPDATA%\tabby\plugins\node_modules\
+```
+
+**方式二：自己编译**
+
+```bash
+npm install && npm run build
+```
+
+然后把 `package.json` 和 `dist/` 复制到：
 
 ```
 %APPDATA%\tabby\plugins\node_modules\tabby-sftp-explorer\
 ```
 
-然后完全退出并重启 Tabby。Tabby 的插件发现逻辑是扫描 `plugins/node_modules`，目录名以 `tabby-` 开头且带 `package.json` 即被识别，不需要在 `plugins/package.json` 里声明。
+两种方式装完都要完全退出并重启 Tabby。Tabby 的插件发现逻辑是扫描 `plugins/node_modules`，目录名以 `tabby-` 开头且带 `package.json` 即被识别，不需要在 `plugins/package.json` 里声明。
 
 ## 打开时的默认路径
 
