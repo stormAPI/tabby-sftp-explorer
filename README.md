@@ -99,7 +99,8 @@ src/
 ## 构建
 
 ```powershell
-cd C:\Users\gfsto\WorkBuddy\workspace\tabby-sftp-explorer
+git clone https://github.com/<你的用户名>/tabby-sftp-explorer.git
+cd tabby-sftp-explorer
 npm install          # 仅首次：typescript + @angular 类型
 npm run build        # 输出 dist/
 ```
